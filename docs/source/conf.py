@@ -186,3 +186,7 @@ epub_exclude_files = ['search.html']
 # -- Markdown Setup ---------------------------------------------------------
 
 source_suffix = ['.rst', '.md']
+
+# The Markdown pages link to each other by their .html names.
+# MyST tries to resolve those as documents and breaks them, so keep them as plain links like recommonmark did.
+myst_all_links_external = True
